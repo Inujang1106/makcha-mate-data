@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-09T07:26:16+09:00",
+  "generatedAt": "2026-11-16T08:07:30+09:00",
   "timetableDate": "2026-11-09",
   "files": {
     "weekday.json.gz": {
@@ -16,7 +16,7 @@
       "size": 1571263
     },
     "stations.json": {
-      "sha256": "a6fd588fe5323f03a90f39f691eb14783ec1885dcbd74d0b1fb38a87e209d368",
+      "sha256": "18b487a5bd695264c3d7ba5e19a04c5c25422a213b68f1ac60caffa40b6acb65",
       "size": 110140
     },
     "holidays.json": {
