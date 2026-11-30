@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T08:07:30+09:00",
-  "timetableDate": "2026-11-09",
+  "generatedAt": "2026-11-30T09:42:06+09:00",
+  "timetableDate": "2026-11-30",
   "files": {
     "weekday.json.gz": {
-      "sha256": "ddbd6849cb83299c75634aab4832af538d82c962bc4802bb4ab40e4d81d6bcb8",
-      "size": 1890087
+      "sha256": "5e45891b14ba735b9bd4236506cc11b700306731c30d89f258d1e65d46462bf5",
+      "size": 1890149
     },
     "saturday.json.gz": {
       "sha256": "fe0148d935f67476b3656da7f7fd2099524d2eeb36d05b43fffb539fb56cb9ed",
@@ -16,7 +16,7 @@
       "size": 1571263
     },
     "stations.json": {
-      "sha256": "18b487a5bd695264c3d7ba5e19a04c5c25422a213b68f1ac60caffa40b6acb65",
+      "sha256": "789fb728a0504224a35166c7c7c2f4011bad815073ec63cb605aaa991907af42",
       "size": 110140
     },
     "holidays.json": {
